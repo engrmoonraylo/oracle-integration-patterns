@@ -2,7 +2,7 @@
 
 ![Oracle Integration Engineered on Medallion Architecture](images/medallion-banner.png)
 
-> **Companion to Edition #6 of the [Real-World Oracle Integration](https://www.linkedin.com/newsletters/real-world-oracle-integration-7513260462159888384) newsletter on LinkedIn.** [Watch the ODTUG webinar](https://www.odtug.com/news/beyond-point-to-point-applying-the-medallion-architecture-to-oracle-integration), [subscribe](https://www.linkedin.com/newsletters/real-world-oracle-integration-7513260462159888384) for the next edition, or [connect with me](https://www.linkedin.com/in/moonraylo).
+> **Companion to Edition #6 of the [Real-World Oracle Integration](https://www.linkedin.com/newsletters/real-world-oracle-integration-7513260462159888384) newsletter on LinkedIn.** [Read the article](https://www.linkedin.com/pulse/oracle-integration-engineered-medallion-architecture-lo-psm-ii-euo3c/), [watch the ODTUG webinar](https://www.odtug.com/news/beyond-point-to-point-applying-the-medallion-architecture-to-oracle-integration), [subscribe](https://www.linkedin.com/newsletters/real-world-oracle-integration-7513260462159888384) for the next edition, or [connect with me](https://www.linkedin.com/in/moonraylo).
 
 Most file-based integrations repeat the same nine steps: pull the data, keep a copy, read the file, stage it, transform it, build the target structure, deliver it, reconcile, and report the result. Point-to-point delivery builds those steps again for every feed.
 
@@ -372,7 +372,7 @@ Limits change between releases: check the service limits for your version.
 
 ## Follow the newsletter
 
-This guide is the companion to **Edition #6 of Real-World Oracle Integration**, my LinkedIn newsletter: production-tested Oracle Integration patterns, one edition at a time. The recording of the [ODTUG webinar](https://www.odtug.com/news/beyond-point-to-point-applying-the-medallion-architecture-to-oracle-integration) walks through the same design. Subscribe for the next edition, and connect with me if you want to compare notes on your own setup.
+This guide is the companion to **[Edition #6 of Real-World Oracle Integration](https://www.linkedin.com/pulse/oracle-integration-engineered-medallion-architecture-lo-psm-ii-euo3c/)**, my LinkedIn newsletter: production-tested Oracle Integration patterns, one edition at a time. The recording of the [ODTUG webinar](https://www.odtug.com/news/beyond-point-to-point-applying-the-medallion-architecture-to-oracle-integration) walks through the same design. Subscribe for the next edition, and connect with me if you want to compare notes on your own setup.
 
 [![Subscribe to the Real-World Oracle Integration newsletter on LinkedIn](../../assets/newsletter-banner.png)](https://www.linkedin.com/newsletters/real-world-oracle-integration-7513260462159888384)
 
